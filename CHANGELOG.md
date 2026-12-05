@@ -5,11 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+- Discover step definitions written with [Bobcat](https://github.com/JasperFx/bobcat)'s attributes (`Bobcat.Given`/`When`/`Then`, and `Bobcat.Check` as a Then), in source and in referenced assemblies. A class that declares steps no longer needs a `[Binding]` to be indexed. Reqnroll and SpecFlow behaviour is unchanged.
+
+## 2026.2.0
+- Support for Rider 2026.2. Fixes [#87](https://github.com/reqnroll/Reqnroll.Rider/issues/87)
+- Fix step-definition caching and navigation for referenced assemblies with Rider 2026.2
+- Use the Java 25 and Gradle 9.1 build toolchain required by the Rider 2026.2 model
+
+## 2026.1.2
+- Fix incorrect translation for Dutch feature files containing a 'Rule' section. Fixes [#85](https://github.com/reqnroll/Reqnroll.Rider/issues/85) (@thimok)
+
+## 2026.1.1
+- Fix comment action not working in feature files. Fixes [#75](https://github.com/reqnroll/Reqnroll.Rider/issues/75)
+- Fix gutter icons for failed steps not showing
+
 ## 2026.1.0
 - Support for Rider 2026.1
 - Replaced existing plugin settings with new settings that match the Reqnroll Visual Studio extension
 - Enhanced .editorconfig support to ensure cross-compatible setting standardization between Rider and Visual Studio
 - Fix blank lines or comments between table rows causing formatting issues. Fixes [#70](https://github.com/reqnroll/Reqnroll.Rider/issues/70)
+
+## 2025.3.4
+- Fix comment action not working in feature files. Fix #75
 
 ## 2025.3.1
 - Fix step completion not always working as expected after a space or at the end of a line
