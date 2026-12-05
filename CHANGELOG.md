@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## Unreleased
 - Discover step definitions written with [Bobcat](https://github.com/JasperFx/bobcat)'s attributes (`Bobcat.Given`/`When`/`Then`, and `Bobcat.Check` as a Then), in source and in referenced assemblies. A class that declares steps no longer needs a `[Binding]` to be indexed. Reqnroll and SpecFlow behaviour is unchanged.
+- Add a `Blank lines before rule` formatting setting (`blank_lines_before_rule` in .editorconfig) to control the blank lines before a `Rule:`. Defaults to 1.
 
 ## 2026.2.0
 - Support for Rider 2026.2. Fixes [#87](https://github.com/reqnroll/Reqnroll.Rider/issues/87)

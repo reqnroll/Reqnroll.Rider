@@ -10,6 +10,7 @@ IndentExamplesTable: false
 TableCellPaddingSize: 1
 BlankLinesBeforeExamples: 1
 BlankLinesBeforeScenario: 1
+BlankLinesBeforeRule: 1
 WrapTagsOnDifferentLines: false
 TableCellRightAlignNumericContent: false
 }

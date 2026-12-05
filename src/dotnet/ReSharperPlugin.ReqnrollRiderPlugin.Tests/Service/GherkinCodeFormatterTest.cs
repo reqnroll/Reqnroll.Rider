@@ -12,6 +12,7 @@ public class GherkinCodeFormatterTest : CodeFormatterWithExplicitSettingsTestBas
 {
     protected override string RelativeTestDataPath => "Formatting";
 
+    [TestCase("BlankLines - BeforeRule")]
     [TestCase("BlankLines - BetweenScenario")]
     [TestCase("BlankLines - BetweenStepAndExamplesBlock")]
     [TestCase("Indent - Background")]
@@ -19,6 +20,7 @@ public class GherkinCodeFormatterTest : CodeFormatterWithExplicitSettingsTestBas
     [TestCase("Indent - Configuration - AllFalse")]
     [TestCase("Indent - Configuration - AllTrue")]
     [TestCase("Indent - Configuration - BlankLinesBeforeExamples")]
+    [TestCase("Indent - Configuration - BlankLinesBeforeRule")]
     [TestCase("Indent - Configuration - BlankLinesBeforeScenario")]
     [TestCase("Indent - Configuration - IndentAndSteps")]
     [TestCase("Indent - Configuration - IndentDataTable")]
