@@ -1,0 +1,27 @@
+﻿Feature: test
+
+    Scenario Outline: A <status> checkout session ends Processing
+
+    Scenario Outline: A <contentType> postback body is forwarded verbatim
+
+    Scenario Outline: A <x> b
+
+    Scenario Outline: A <y> b
+
+    |Scenario Outline|(0): Identical <status> outline title
+
+    |Scenario Outline|(1): Identical <status> outline title
+
+    |Scenario|(2): Same <status> title
+
+    |Scenario Outline|(3): Same <status> title
+
+    Scenario Outline: <name>
+
+    |Scenario Outline|(4):
+---------------------------------------------------------
+(0): ReSharper Underlined Error Highlighting: The feature file already contains a scenario with this title.
+(1): ReSharper Underlined Error Highlighting: The feature file already contains a scenario with this title.
+(2): ReSharper Underlined Error Highlighting: The feature file already contains a scenario with this title.
+(3): ReSharper Underlined Error Highlighting: The feature file already contains a scenario with this title.
+(4): ReSharper Underlined Error Highlighting: Missing title

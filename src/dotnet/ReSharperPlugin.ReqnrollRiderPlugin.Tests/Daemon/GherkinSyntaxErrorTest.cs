@@ -17,5 +17,6 @@ public class GherkinSyntaxErrorTest : HighlightingTestBase
     [TestCase("MissingFeatureLine")]
     [TestCase("MissingStepKeyword")]
     [TestCase("MissingScenarioKeyword")]
+    [TestCase("DuplicateScenarioTitles")]
     public void TestFormat(string name) { DoOneTest(name); }
 }
