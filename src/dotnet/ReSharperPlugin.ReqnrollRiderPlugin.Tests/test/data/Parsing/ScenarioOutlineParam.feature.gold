@@ -8,7 +8,7 @@ GherkinFile: ScenarioOutlineParam.feature
     GherkinToken(13,2): NEW_LINE('\n')
     GherkinToken(15,2): NEW_LINE('\n')
     GherkinToken(17,2): WHITE_SPACE('  ')
-    GherkinScenarioOutline: Opening
+    GherkinScenarioOutline: Opening <scan> Scan Settings
       GherkinToken(19,16): SCENARIO_OUTLINE_KEYWORD('Scenario Outline')
       GherkinToken(35,1): COLON(':')
       GherkinToken(36,1): WHITE_SPACE(' ')
